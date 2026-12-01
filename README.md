@@ -148,5 +148,5 @@ GitHub: [sanghavinishra-star](https://github.com/sanghavinishra-star)
 ---
 ## 📄 Project Documentation
 
-[View Project Overview (PDF)](TalentPulse-AI-CV-Analyzer-Project-Overview.pdf)
+[View Project Overview (PDF)](TalentPulse-AI-CV-Analyzer-Project-Overview.pdf.pdf)
 
