@@ -1,0 +1,28 @@
+Maya Patel
+maya.patel.dev@example.com | +1 (206) 555-8291 | Seattle, WA
+GitHub: https://github.com/mayapatel-code
+
+OBJECTIVE
+Motivated Computer Science graduate seeking an Associate Software Engineer role. Eager to contribute foundational skills in Python, JavaScript, and database management while building scalable cloud applications.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Washington | Graduated May 2023 | GPA: 3.7 / 4.0
+
+PROJECTS
+• University Course Scheduler Web App:
+  Built a web portal using Python, Flask, and SQLite allowing 800+ students to simulate course schedules without enrollment conflicts.
+  Integrated responsive CSS and JavaScript for dynamic schedule previews.
+• Automated Data Scraper & Visualizer:
+  Developed Python scripts utilizing Pandas and Matplotlib to analyze housing market trends across 15,000 listings.
+
+INTERNSHIP EXPERIENCE
+Software Development Intern | NextGen Apps | Summer 2022
+• Collaborated with engineering team to implement 12 REST API endpoints using Python and Flask.
+• Wrote 35+ unit tests using Pytest, boosting project test coverage from 60% to 78%.
+• Resolved 18 front-end bug tickets using HTML, CSS, and vanilla JavaScript.
+
+TECHNICAL SKILLS
+• Languages: Python, JavaScript, SQL, HTML5, CSS3, C++
+• Frameworks & Tools: Flask, Git, GitHub, Pytest, SQLite, VS Code, Linux
+• Concepts: Object-Oriented Programming, Data Structures, Algorithms, REST APIs

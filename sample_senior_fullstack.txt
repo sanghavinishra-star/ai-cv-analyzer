@@ -1,0 +1,36 @@
+Alex Chen
+alex.chen.eng@example.com | +1 (415) 555-0198 | San Francisco, CA
+LinkedIn: https://linkedin.com/in/alexchen-cloud | GitHub: https://github.com/alexchen-dev | Portfolio: https://alexchen.tech
+
+PROFESSIONAL SUMMARY
+Senior Distributed Systems and Full-Stack Software Engineer with 7+ years of experience architecting high-throughput microservices, real-time data pipelines, and responsive web applications. Proven track record of optimizing latency by 45%, scaling systems to 10M+ daily active users, and mentoring 12+ software engineers.
+
+WORK EXPERIENCE
+Senior Staff Software Engineer | CloudScale Networks | 2021 – Present
+• Architected and deployed an event-driven microservices architecture using FastAPI, Apache Kafka, and Docker, reducing API response latency from 450ms to 65ms across 12M daily requests.
+• Engineered distributed caching infrastructure utilizing Redis Cluster and PostgreSQL read-replicas, sustaining 99.99% system availability and cutting database query load by 55%.
+• Spearheaded migration of legacy monolith to Kubernetes (EKS) orchestrated containers with automated Terraform CI/CD pipelines, slashing release cycle deployment duration by 80%.
+• Built high-performance responsive web dashboard using React, TypeScript, and Tailwind CSS, increasing user workflow completion rates by 34%.
+• Mentored 8 junior and mid-level software engineers on system design principles, concurrency models, and code quality standards.
+
+Full-Stack Software Engineer | FinTech Velocity Labs | 2018 – 2021
+• Developed secure RESTful and gRPC microservices in Go and Python processing $14M+ in daily transaction volume with sub-100ms response times.
+• Implemented distributed rate-limiting and circuit-breaking algorithms, preventing DDoS outages and reducing 5xx error rates by 94%.
+• Designed real-time fraud detection pipeline using Python, Scikit-Learn, and WebSockets, flagging suspicious transactions in under 20ms with 98.2% precision.
+• Optimized PostgreSQL and MongoDB schemas, eliminating slow table locks and improving P99 indexing performance by 3.5x.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, Go, TypeScript, JavaScript, SQL, Bash
+• Backend & Architecture: FastAPI, Django, Node.js, Express.js, gRPC, RESTful APIs, Microservices, System Design, Celery
+• Distributed Systems & Databases: PostgreSQL, Redis, Apache Kafka, RabbitMQ, MongoDB, Elasticsearch
+• Cloud & DevOps: AWS (EKS, S3, RDS, Lambda), Docker, Kubernetes, Terraform, CI/CD, GitHub Actions, NGINX, Linux
+• Frontend: React, Next.js, TypeScript, Tailwind CSS, Redux, HTML5, CSS3
+• Testing & Practices: Pytest, Jest, TDD, Agile, Scrum, High Availability, Load Balancing, Circuit Breakers
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2014 – 2018 | GPA: 3.85 / 4.0
+
+PROJECTS
+• OpenQueue: Open-source distributed task queue built with Python, Redis, and WebSockets supporting 50,000 tasks/min (1.2k GitHub Stars).
+• HyperKV: Distributed, in-memory key-value store in Go implementing Raft consensus for leader election and fault-tolerant replication.

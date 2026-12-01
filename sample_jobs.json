@@ -1,0 +1,26 @@
+[
+  {
+    "id": "job_senior_fullstack",
+    "title": "Senior Full Stack & Distributed Systems Engineer",
+    "department": "Platform Core Engineering",
+    "description": "We are seeking a Senior Full-Stack Engineer with strong distributed systems foundations to architect and scale our real-time core platform. You will design event-driven microservices that sustain 10M+ daily events while crafting responsive web interfaces.\n\nKey Responsibilities:\n• Architect, develop, and maintain high-throughput microservices using Python (FastAPI/Django) and Node.js or Go.\n• Build low-latency data pipelines utilizing Apache Kafka, RabbitMQ, and Redis caching clusters.\n• Model and optimize distributed database architectures on PostgreSQL and MongoDB with strict ACID reliability.\n• Develop responsive, modular web frontends using React, TypeScript, and Tailwind CSS.\n• Deploy containerized services on AWS using Docker, Kubernetes (EKS), and Terraform CI/CD pipelines.\n\nRequirements:\n• 5+ years of production software engineering experience in full-stack or backend systems.\n• Strong mastery of Python, TypeScript, and SQL.\n• Hands-on expertise with microservices, System Design, REST APIs, and event-driven architecture.\n• Solid understanding of cloud infrastructure (AWS, Docker, Kubernetes).\n• Passion for writing quantifiable, high-impact software with automated unit and integration tests (Pytest/Jest)."
+  },
+  {
+    "id": "job_ai_ml_engineer",
+    "title": "Senior AI / Machine Learning & LLM Systems Engineer",
+    "department": "Applied AI Research",
+    "description": "We are looking for an AI/ML Systems Engineer to build production-grade Retrieval-Augmented Generation (RAG) pipelines, semantic vector search infrastructure, and automated LLM evaluation guardrails.\n\nKey Responsibilities:\n• Build and scale semantic search and vector indexing pipelines using ChromaDB, pgvector, or Pinecone.\n• Develop production Python microservices using FastAPI, PyTorch, and Scikit-Learn.\n• Implement RAG systems with LangChain / LlamaIndex, fine-tuning embedding models for specialized document domain tasks.\n• Optimize inference latency and batch throughput across GPU clusters and serverless endpoints.\n• Establish automated MLOps pipelines with Docker, Kubernetes, and GitHub Actions.\n\nRequirements:\n• 4+ years of machine learning engineering experience in production environments.\n• Mastery of Python, PyTorch/TensorFlow, Pandas, NumPy, and Scikit-Learn.\n• Hands-on experience with LLMs, prompt engineering, vector databases, and NLP tokenization.\n• Proven ability to design scalable backend APIs with FastAPI or Flask.\n• Strong background in system design, data structures, and mathematical optimization."
+  },
+  {
+    "id": "job_devops_cloud_architect",
+    "title": "Cloud Infrastructure & DevOps Site Reliability Engineer (SRE)",
+    "department": "Infrastructure & Cloud Ops",
+    "description": "Seeking an SRE / Cloud Architect to maintain 99.99% availability across multi-region Kubernetes clusters on AWS and Google Cloud.\n\nKey Responsibilities:\n• Define and maintain Infrastructure as Code (IaC) utilizing Terraform and Ansible across multi-region cloud environments.\n• Manage and scale production Kubernetes (EKS/GKE) clusters, service meshes (Istio), and ingress controllers (NGINX).\n• Build automated CI/CD deployment pipelines using GitHub Actions, GitLab CI, and Helm.\n• Implement distributed observability with Prometheus, Grafana, and Datadog for P99 latency and error tracking.\n• Enforce zero-trust security policies, IAM access controls, and TLS encryption standards.\n\nRequirements:\n• 4+ years in DevOps, Cloud Engineering, or SRE roles.\n• Deep expertise in AWS or GCP cloud networking (VPC, Route53, ALB, Security Groups).\n• Production experience administering Kubernetes, Docker, and Linux systems.\n• Proficiency in Python, Bash, or Go for infrastructure automation.\n• Experience with disaster recovery, failover testing, and high availability design."
+  },
+  {
+    "id": "job_backend_system_design",
+    "title": "Staff Backend Engineer - High Concurrency Systems",
+    "department": "Core Infrastructure",
+    "description": "Join our Core Systems team to design ultra-high-throughput financial and message processing engines operating at 100,000+ QPS.\n\nKey Responsibilities:\n• Design distributed storage and caching topologies utilizing Redis, Cassandra, and PostgreSQL sharding.\n• Optimize concurrent network I/O and serialization using gRPC, Protocol Buffers, and WebSockets.\n• Formulate resilient system design strategies including circuit breakers, bulkhead isolation, and distributed rate limiters.\n• Lead architectural reviews, author technical RFCs, and mentor engineering teams.\n\nRequirements:\n• 7+ years building distributed backend services in Go, Python, or Java.\n• Deep knowledge of database internals, concurrency primitives, and CAP Theorem trade-offs.\n• Track record of designing systems capable of handling tens of thousands of requests per second."
+  }
+]
