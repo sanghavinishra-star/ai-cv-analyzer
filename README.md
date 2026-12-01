@@ -146,5 +146,7 @@ TYBSc Artificial Intelligence Student
 GitHub: [sanghavinishra-star](https://github.com/sanghavinishra-star)
 
 ---
+## 📄 Project Documentation
 
-*TalentPulse AI – Making Resume Analysis Smarter.*
+[View Project Overview (PDF)](TalentPulse-AI-CV-Analyzer-Project-Overview.pdf)
+
